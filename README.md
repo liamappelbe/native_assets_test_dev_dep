@@ -5,6 +5,7 @@ cd my_package
 dart pub get
 dart test  # Passes
 dart run test/my_package_test.dart  # Fails
+dart run test  # Also fails
 ```
 
 The error looks like this:
